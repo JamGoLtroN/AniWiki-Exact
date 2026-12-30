@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>10.0</LangVersion>
+    <Version>0.2.0</Version>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GameDir Condition="'$(GameDir)' == ''">$(LUMENTALE_DIR)</GameDir>
+    <Core>$(GameDir)/BepInEx/core</Core>
+    <Interop>$(GameDir)/BepInEx/interop</Interop>
+  </PropertyGroup>
+  <Target Name="CheckLocalReferences" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(Core)/BepInEx.Unity.IL2CPP.dll') Or !Exists('$(Interop)/Assembly-CSharp.dll')"
+           Text="Set GameDir to the game directory with initialized BepInEx 6 IL2CPP (core and interop)." />
+  </Target>
+  <ItemGroup>
+    <Reference Include="$(Core)/BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(Core)/BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(Core)/0Harmony.dll" Private="false" />
+    <Reference Include="$(Core)/Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(Interop)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(Interop)/Il2Cppmscorlib.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.UI.dll" Private="false" />
+    <Reference Include="$(Interop)/UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="$(Interop)/Unity.TextMeshPro.dll" Private="false" />
+  </ItemGroup>
+</Project>

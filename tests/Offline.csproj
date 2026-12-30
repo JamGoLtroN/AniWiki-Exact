@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <GameDir Condition="'$(GameDir)' == ''">$(LUMENTALE_DIR)</GameDir>
+    <Core>$(GameDir)/BepInEx/core</Core>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../src/*.cs" />
+    <Reference Include="$(Core)/0Harmony.dll" />
+    <Reference Include="$(Core)/MonoMod.*.dll" />
+    <Reference Include="$(Core)/Mono.Cecil*.dll" />
+  </ItemGroup>
+</Project>
