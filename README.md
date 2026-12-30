@@ -1,10 +1,12 @@
 # AniWiki Exact
 
-**LumenTale: Memories of Trey · 0.2.0 beta · Windows x64 · English**
+See the exact evolution requirements on the arrows in **LumenTale: Memories of Trey**. The mod reads the game's data and leaves hidden portraits and locked information alone.
 
-What does “Through Item” mean for Lampecko? Open the Evolution Chart in AniWiki and the arrow reads **Level 25 + Lampalite**. AniWiki Exact reads the requirements from the game's evolution data and puts them on the existing arrows. Hidden portraits stay hidden.
+**[Download v0.2.0 beta](https://github.com/JamGoLtroN/AniWiki-Exact/releases/download/v0.2.0/AniWikiExact_v0.2.0.zip)** · [Release notes](https://github.com/JamGoLtroN/AniWiki-Exact/releases/tag/v0.2.0) · Windows x64 · BepInEx 6 IL2CPP · English
 
-![Lampecko requires level 25 and Lampalite. Its next form is still hidden.](images/lampecko.png)
+![Lampecko goes from “Through Item” to “Level 25 + Lampalite”. Almyuna goes from “By Level +” to “Level 28 + Night”. Both evolved forms remain hidden.](images/before-after.gif)
+
+The top row shows the original hint, photographed in-game. The bottom row shows the same arrow with AniWiki Exact. **Still comparisons** · [Lampecko](images/compare-lampecko.png) · [Almyuna](images/compare-almyuna.png)
 
 ## Install
 
@@ -15,15 +17,13 @@ What does “Through Item” mean for Lampecko? Open the Evolution Chart in AniW
 
 No hotkey or separate mod manager is required. To uninstall, close the game and remove only `AniWikiExact.dll`. Your saves need no conversion.
 
-## Examples seen in the game
+## In-game screenshots
 
-| Chart | What the arrows show |
-| --- | --- |
-| [Almyuna](images/almyuna.png) | Level 28 + Night |
-| [Lampecko](images/lampecko.png) | Level 25 + Lampalite |
-| [Owaxle](images/owaxle.png) | Level 20 on the first arrow, Level 30 + Candleshroom on the second |
-| [Puffella](images/puffella.png) | Felicis Trait 20 uses |
-| [Rushog, Felicis form](images/rushog.png) | Level 36 in Suvius Peak or Area 12 |
+[![Owaxle's chart shows a separate condition for each step](images/owaxle.png)](images/owaxle.png) | [![Puffella needs 20 uses of the Felicis Trait](images/puffella.png)](images/puffella.png) | [![Rushog can evolve at level 36 in either of two locations](images/rushog.png)](images/rushog.png)
+:--- | :--- | :---
+**Owaxle** · Level 20, then level 30 + Candleshroom | **Puffella** · 20 uses of the Felicis Trait | **Rushog (Felicis)** · Level 36 in Suvius Peak or Area 12
+
+Full charts for [Lampecko](images/lampecko.png) and [Almyuna](images/almyuna.png) are also available.
 
 Where supported, extra details such as an item count or progress appear only when exactly one active party member matches the form before that arrow. Reopen the entry after changing your party. The plugin never searches Anispace or shows a “Your Level” line.
 
@@ -53,4 +53,4 @@ The plugin is written to `src/bin/Release/AniWikiExact.dll`. The offline suite u
 
 Include the game and plugin versions, language, Animon, form and a cropped image of the arrow. Mention if it happens after a party change. Please omit saves, account information and full log files.
 
-An independent fan mod by JamGoLtroN. The code and documentation were created with generative AI. Screenshots are from in-game tests.
+An independent fan mod by JamGoLtroN. Generative AI helped create the code, documentation and comparison layout. All game views come from in-game tests.
